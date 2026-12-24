@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+data/
+NyankoData/
+.engine-data.migrating/
+*.log
+.DS_Store
+Thumbs.db
