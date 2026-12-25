@@ -33,7 +33,7 @@ Nyanko Voice Changer is a free desktop voice changer for Windows that runs RVC v
 
 ⚙️ REQUIREMENTS
 • Windows 10 or 11 (64-bit)
-• DirectX 12 / DirectML capable GPU recommended (tested on AMD Radeon RX 6800 XT: ~16 ms per 80 ms block, ~175 ms total delay; results vary by PC) — CPU fallback included
+• DirectX 12 / DirectML capable GPU recommended (tested on AMD Radeon RX 6800 XT: ~16–22 ms per 80 ms block, ~200 ms total delay; results vary by PC) — CPU fallback included
 • Internet connection on first run (shared AI models), offline after that
 • A virtual audio cable for use in other apps (VB-CABLE is free)
 
@@ -60,19 +60,19 @@ Built on the open-source VC Client v3.0.2 engine by w-okada (MIT License) with M
 rvc, rvc v2, free voice changer, voice changer, rvc voice changer, real time voice changer, free rvc, rvc v2 free, no subscription voice changer, ai voice changer, voice changer for discord, discord voice changer, pc voice changer, windows voice changer, local voice changer, offline voice changer, nyanko voice changer, nyanko gaming, vc client, virtual microphone, vb-cable, directml, voice conversion, how to use rvc, rvc tutorial, free voice changer no subscription
 ```
 
-## Optional chapters (only if the video is long enough — replace timestamps with your real ones)
+## Chapters (real timestamps from the final walkthrough video)
 
 YouTube requires chapters to start at `00:00` and have at least 3 entries, each at least 10 seconds long.
 
 ```text
 ⏱️ CHAPTERS
 00:00 Intro
-00:20 What is Nyanko Voice Changer?
-01:00 Download & install
-01:40 First run & setup
-02:30 Add your RVC v2 voice
-03:40 Audio setup with VB-CABLE
-04:30 Go live in Discord / games
-05:20 Tuning & tips
-06:00 Portable mode & backup
+00:16 What is Nyanko Voice Changer?
+00:47 Download & install
+01:10 First run & setup
+01:35 Add your RVC v2 voice
+01:55 Audio setup with VB-CABLE
+02:21 Go live in Discord / games
+02:41 Tuning & tips
+03:10 Portable mode & backup
 ```
